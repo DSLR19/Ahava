@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahava - Reformas e Personalizações</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="img/ahava.png" alt="Logo Ahava" class="logo-img">
+                <span>Ahava</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#processo">Processo</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Personalize suas Bíblias, Livros e Mais!</h1>
+            <p>Transforme seus objetos em obras-primas únicas e personalizadas</p>
+
+        </div>
+        <div class="hero-image">
+            <div class="placeholder-image">
+                <img src="img/ahava.png" alt="Logo Ahava" class="hero-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Reforma de Bíblias</h3>
+                    <p>Renove sua bíblia com encadernação de qualidade, cores personalizadas e acabamento profissional.
+                    </p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Encadernação de Livros</h3>
+                    <p>Transforme seus livros com capas e lombadas personalizadas. Ideal para obras de autor.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-bookmark"></i>
+                    </div>
+                    <h3>Tags Personalizadas</h3>
+                    <p>Crie marcadores únicos para distribuir ou presentes. Diversos tamanhos e materiais.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Banners Customizados</h3>
+                    <p>Banners impressos com seus designs, mensagens ou logotipos. Tamanhos variados.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Papelaria Personalizada</h3>
+                    <p>Cartões, blocos de notas, envelopes com sua marca ou design especial.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-shirt"></i>
+                    </div>
+                    <h3>Camisetas Personalizadas</h3>
+                    <p>Camisetas estampadas com seus designs, frases ou logotipos. Cores e tamanhos variados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="processo" id="processo">
+        <div class="container">
+            <h2>Como Funciona</h2>
+            <div class="tempo-grid">
+                <div class="tempo-item">
+                    <div class="tempo-number">1</div>
+                    <h3>Escolha o Serviço</h3>
+                    <p>Selecione o tipo de personalização que deseja</p>
+                </div>
+                <div class="tempo-item">
+                    <div class="tempo-number">2</div>
+                    <h3>Customize</h3>
+                    <p>Escolha cores, materiais e detalhes do seu projeto</p>
+                </div>
+                <div class="tempo-item">
+                    <div class="tempo-number">3</div>
+                    <h3>Aprovação</h3>
+                    <p>Receba visualização e aprove antes de produzir</p>
+                </div>
+                <div class="tempo-item">
+                    <div class="tempo-number">4</div>
+                    <h3>Entrega</h3>
+                    <p>Receba seu produto pronto e impecável</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <div class="portfolio-filtros">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="biblias">Bíblias</button>
+                <button class="filtro-btn" data-filter="papelaria">Papelaria</button>
+                <button class="filtro-btn" data-filter="camisetas">Camisetas</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="biblias">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Reforma de Bíblia - Purple</h3>
+                    <p>Encadernação com acabamento em roxo e lilás</p>
+                </div>
+                <div class="portfolio-item" data-category="biblias">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Reforma de Bíblia - Bege</h3>
+                    <p>Encadernação com acabamento em ouro</p>
+                </div>
+                <div class="portfolio-item" data-category="papelaria">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Papelaria Corporativa</h3>
+                    <p>Conjunto completo de papelaria personalizada</p>
+                </div>
+                <div class="portfolio-item" data-category="papelaria">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Kit de Tags</h3>
+                    <p>Tags coloridas para presentes especiais</p>
+                </div>
+                <div class="portfolio-item" data-category="camisetas">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Camisetas em Evento</h3>
+                    <p>Camisetas personalizadas com logotipo</p>
+                </div>
+                <div class="portfolio-item" data-category="camisetas">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Camisetas Personalizadas</h3>
+                    <p>Estampas customizadas em cores vibrantes</p>
+                </div>
+                <div class="portfolio-item" data-category="banners">
+                    <div class="portfolio-image" onclick="abrirGaleria(this)">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Banners Customizados</h3>
+                    <p>Banners impressos com designs e logotipos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox" onclick="fecharGaleria()">
+        <div class="lightbox-content">
+            <span class="close" onclick="fecharGaleria()">&times;</span>
+            <div class="lightbox-image">
+                <i class="fas fa-image"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEPOIMENTOS -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2>O que Nossos Clientes Dizem</h2>
+            <div class="depoimentos-container">
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Ficou perfeito! Minha bíblia reformada superou minhas expectativas. Muito profissional!"</p>
+                    <strong>- Maria Silva</strong>
+                </div>
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Entrega rápida e qualidade excelente! Recomendo muito."</p>
+                    <strong>- João Santos</strong>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Entrega rápida e qualidade excelente! Recomendo muito."</p>
+                    <strong>- João Santos</strong>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"As camisetas ficaram lindas! Exatamente como imaginei. Voltarei com certeza!"</p>
+                    <strong>- Ana Costa</strong>
+                </div>
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Reformou meu livro de memórias com perfeição. Agora é uma obra de arte!"</p>
+                    <strong>- Pedro Oliveira</strong>
+                </div>
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Personalizou meu material de papelaria para a empresa. Ficou profissional demais!"</p>
+                    <strong>- Lucas Ferreira</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section class="calculadora">
+        <div class="container">
+            <h2>Calculadora de Orçamento</h2>
+            <p class="calc-subtitle">Calcule um orçamento rápido para seu projeto</p>
+            <div class="calc-form">
+                <div class="calc-item">
+                    <label>Serviço</label>
+                    <select id="servico" onchange="calcularOrcamento()">
+                        <option value="0">Selecione um serviço</option>
+                        <option value="50">Reforma de Bíblia (R$ 50)</option>
+                        <option value="40">Encadernação de Livro (R$ 40)</option>
+                        <option value="15">Tags Personalizadas (R$ 15)</option>
+                        <option value="100">Banners Customizados (R$ 100)</option>
+                        <option value="25">Papelaria Personalizada (R$ 25)</option>
+                        <option value="20">Camisetas Personalizadas (R$ 20)</option>
+                    </select>
+                </div>
+                <div class="calc-item">
+                    <label>Quantidade</label>
+                    <input type="number" id="quantidade" value="1" min="1" onchange="calcularOrcamento()"
+                        oninput="calcularOrcamento()">
+                </div>
+                <div class="calc-item">
+                    <label>Extras</label>
+                    <select id="extras" onchange="calcularOrcamento()">
+                        <option value="0">Nenhum</option>
+                        <option value="10">Acabamento Premium (+R$ 10)</option>
+                        <option value="15">Gravação (+R$ 15)</option>
+                        <option value="20">Embalagem Especial (+R$ 20)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="calc-resultado">
+                <p>Valor Total: <span id="resultado">R$ 0,00</span></p>
+                <button class="btn btn-primary" onclick="abrirWhatsappComOrcamento()">Solicitar Orçamento</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <div class="container">
+        <h2>Entre em Contato</h2>
+        <div class="contato-content">
+            <div class="contato-info">
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/5532988928177" target="_blank">(32) 98892-8177</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <a href="mailto:contato_ruthellem@hotmail.com">contato_ruthellem@hotmail.com</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Endereço</h3>
+                        <p>Rua trajano Bras de Oliveira, nº 307 Jardim natal - Juiz de Fora, MG</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Personaliza. Todos os direitos reservados.</p>
+            <div class="social-links">
+                
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/5532988928177?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20serviços%20de%20personalização."
+        target="_blank" class="whatsapp-float" title="Fale conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
